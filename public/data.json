@@ -1,0 +1,287 @@
+[
+  {
+    "product_id": "L002",
+    "product_title": "Gaming Laptop X",
+    "product_image": "https://images.pexels.com/photos/7974/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Laptops",
+    "price": 1299.99,
+    "description": "A powerful gaming laptop with top-tier graphics and cooling system.",
+    "specifications": [
+      "Processor: AMD Ryzen 9",
+      "Graphics: NVIDIA RTX 3060",
+      "RAM: 16GB",
+      "Storage: 1TB SSD"
+    ],
+    "availability": true,
+    "rating": 4.6,
+    "brand": "GameCore",
+    "warranty": "2 years"
+  },
+
+  {
+    "product_id": "CH002",
+    "product_title": "Wireless Charger Pad",
+    "product_image": "https://images.pexels.com/photos/5083410/pexels-photo-5083410.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Chargers",
+    "price": 69.99,
+    "description": "Sleek wireless charger pad for Qi-enabled devices.",
+    "specifications": [
+      "Charging Speed: 15W",
+      "Material: Aluminum",
+      "Compatibility: Qi-certified devices"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "brand": "WirelessEase",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "C002",
+    "product_title": "All-in-One Desktop",
+    "product_image": "https://images.pexels.com/photos/777001/pexels-photo-777001.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Computers",
+    "price": 799.99,
+    "description": "Space-saving all-in-one computer with a sleek design.",
+    "specifications": [
+      "Processor: Intel Core i5",
+      "RAM: 8GB",
+      "Storage: 256GB SSD",
+      "Display: 23.8-inch Full HD"
+    ],
+    "availability": true,
+    "rating": 3.5,
+    "brand": "DeskMate",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "P001",
+    "product_title": "Flagship Smartphone Pro",
+    "product_image": "https://images.pexels.com/photos/1092644/pexels-photo-1092644.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Phones",
+    "price": 999.99,
+    "description": "Top-tier smartphone with exceptional camera and performance.",
+    "specifications": [
+      "Processor: Snapdragon 888",
+      "RAM: 12GB",
+      "Storage: 256GB",
+      "Camera: 108MP Quad"
+    ],
+    "availability": true,
+    "rating": 4.8,
+    "brand": "PhoneElite",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "PB001",
+    "product_title": "Portable Power Bank 20000mAh",
+    "product_image": "https://images.pexels.com/photos/16814788/pexels-photo-16814788/free-photo-of-man-charging-cellphone-with-powerbank.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Power Banks",
+    "price": 59.99,
+    "description": "High-capacity power bank for charging multiple devices.",
+    "specifications": [
+      "Capacity: 20000mAh",
+      "Ports: 2 (USB-C, USB-A)",
+      "Weight: 300g"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "ChargeMax",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "P002",
+    "product_title": "Affordable Smartphone Lite",
+    "product_image": "https://images.pexels.com/photos/887751/pexels-photo-887751.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Phones",
+    "price": 299.99,
+    "description": "Budget smartphone with reliable performance.",
+    "specifications": [
+      "Processor: MediaTek G80",
+      "RAM: 4GB",
+      "Storage: 64GB",
+      "Battery: 5000mAh"
+    ],
+    "availability": true,
+    "rating": 4.4,
+    "brand": "SmartSave",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "L003",
+    "product_title": "Workstation Laptop XL",
+    "product_image": "https://images.pexels.com/photos/129208/pexels-photo-129208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Laptops",
+    "price": 1499.99,
+    "description": "Designed for professionals needing extreme performance for heavy tasks.",
+    "specifications": [
+      "Processor: Intel Xeon",
+      "RAM: 32GB",
+      "Storage: 2TB SSD",
+      "Graphics: Quadro T1000"
+    ],
+    "availability": false,
+    "rating": 3.9,
+    "brand": "ProStation",
+    "warranty": "3 years"
+  },
+
+  {
+    "product_id": "L005",
+    "product_title": "Convertible Laptop C",
+    "product_image": "https://images.pexels.com/photos/109371/pexels-photo-109371.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Laptops",
+    "price": 899.99,
+    "description": "Convertible laptop with a touchscreen and 360-degree hinge.",
+    "specifications": [
+      "Processor: Intel Core i7",
+      "RAM: 16GB",
+      "Storage: 512GB SSD",
+      "Display: 13.3-inch Full HD Touch"
+    ],
+    "availability": true,
+    "rating": 2.7,
+    "brand": "FlexiTech",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "L006",
+    "product_title": "Student Laptop E",
+    "product_image": "https://images.pexels.com/photos/303383/pexels-photo-303383.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Laptops",
+    "price": 549.99,
+    "description": "Compact and lightweight laptop for students.",
+    "specifications": [
+      "Processor: Intel Core i3",
+      "RAM: 8GB",
+      "Storage: 128GB SSD",
+      "Battery: 10 hours"
+    ],
+    "availability": false,
+    "rating": 4.5,
+    "brand": "LearnMate",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "C001",
+    "product_title": "Gaming Desktop PC",
+    "product_image": "https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Computers",
+    "price": 1499.99,
+    "description": "High-performance gaming desktop with powerful graphics and cooling.",
+    "specifications": [
+      "Processor: Intel Core i9",
+      "RAM: 32GB",
+      "Storage: 1TB SSD",
+      "Graphics: NVIDIA RTX 3080"
+    ],
+    "availability": true,
+    "rating": 4.9,
+    "brand": "GameCore",
+    "warranty": "2 years"
+  },
+  {
+    "product_id": "S001",
+    "product_title": "Fitness Smartwatch F1",
+    "product_image": "https://images.pexels.com/photos/51011/pexels-photo-51011.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Smartwatches",
+    "price": 199.99,
+    "description": "Fitness-focused smartwatch with heart rate monitoring.",
+    "specifications": [
+      "Display: 1.2-inch AMOLED",
+      "Battery Life: 10 days",
+      "Water Resistance: 5 ATM"
+    ],
+    "availability": true,
+    "rating": 4.7,
+    "brand": "ActiveTech",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "L001",
+    "product_title": "Ultrabook Pro 15",
+    "product_image": "https://images.pexels.com/photos/812264/pexels-photo-812264.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Laptops",
+    "price": 999.99,
+    "description": "A high-performance ultrabook with a 15-inch display and powerful processor.",
+    "specifications": [
+      "Processor: Intel Core i7",
+      "RAM: 16GB",
+      "Storage: 512GB SSD",
+      "Display: 15.6-inch Full HD"
+    ],
+    "availability": true,
+    "rating": 4.8,
+    "brand": "TechGear",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "S002",
+    "product_title": "Luxury Smartwatch L",
+    "product_image": "https://images.pexels.com/photos/1334602/pexels-photo-1334602.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Smartwatches",
+    "price": 299.99,
+    "description": "Luxury smartwatch with premium materials and advanced features.",
+    "specifications": [
+      "Display: 1.4-inch AMOLED",
+      "Battery Life: 7 days",
+      "GPS: Built-in"
+    ],
+    "availability": true,
+    "rating": 4.9,
+    "brand": "LuxuryWear",
+    "warranty": "2 years"
+  },
+  {
+    "product_id": "CH001",
+    "product_title": "Fast Charger 65W",
+    "product_image": "https://images.pexels.com/photos/914912/pexels-photo-914912.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Chargers",
+    "price": 59.99,
+    "description": "Fast charger with 65W power delivery for quick charging.",
+    "specifications": [
+      "Output Power: 65W",
+      "Ports: 2 (USB-C, USB-A)",
+      "Compatibility: Universal"
+    ],
+    "availability": true,
+    "rating": 3.6,
+    "brand": "PowerCharge",
+    "warranty": "1 year"
+  },
+
+  {
+    "product_id": "PB002",
+    "product_title": "Slim Power Bank 10000mAh",
+    "product_image": "https://images.pexels.com/photos/4812315/pexels-photo-4812315.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Power Banks",
+    "price": 49.99,
+    "description": "Ultra-slim power bank with fast charging capabilities.",
+    "specifications": [
+      "Capacity: 10000mAh",
+      "Weight: 150g",
+      "Material: Aluminum"
+    ],
+    "availability": false,
+    "rating": 3.2,
+    "brand": "SlimCharge",
+    "warranty": "1 year"
+  },
+  {
+    "product_id": "L004",
+    "product_title": "Budget Laptop S",
+    "product_image": "https://images.pexels.com/photos/459653/pexels-photo-459653.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "category": "Laptops",
+    "price": 599.99,
+    "description": "Affordable laptop with decent performance for everyday use.",
+    "specifications": [
+      "Processor: Intel Core i5",
+      "RAM: 8GB",
+      "Storage: 256GB SSD",
+      "Display: 14-inch HD"
+    ],
+    "availability": true,
+    "rating": 4.3,
+    "brand": "ValueTech",
+    "warranty": "1 year"
+  }
+]

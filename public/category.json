@@ -1,0 +1,8 @@
+[
+  { "id": 1, "category": "Laptops" },
+  { "id": 2, "category": "Computers" },
+  { "id": 3, "category": "Phones" },
+  { "id": 4, "category": "Smartwatches" },
+  { "id": 5, "category": "Chargers" },
+  { "id": 6, "category": "Power Banks" }
+]
